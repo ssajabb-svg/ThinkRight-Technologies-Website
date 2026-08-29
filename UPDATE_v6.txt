@@ -1,0 +1,8 @@
+ThinkRight Technologies Website v6
+Invoice Professional animation refinement:
+- Real software screen is smaller and fully visible.
+- Screenshot aspect ratio now matches the source captures, avoiding crop.
+- Floating information cards moved away from key UI areas.
+- Smoother screen transitions.
+- AI Assistant and AI Receipt Intelligence remain visible longer.
+- Responsive layout refined for laptop, tablet and mobile screens.

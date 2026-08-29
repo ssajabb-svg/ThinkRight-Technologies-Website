@@ -1,0 +1,1 @@
+v7: Homepage unified product switcher. AIMS Inventory, Invoice Professional and Builder Studio now share one animated hero stage. Builder Studio is clearly marked In Development. Individual product pages remain intact.

@@ -1,0 +1,4 @@
+ThinkRight Technologies Final Website v10
+- Added (3-Day Free Trial) beneath the Open Invoice Professional CTA on the homepage.
+- Preserved compact top product tabs and higher animation layout from v9.
+- No other product content or navigation behavior changed.

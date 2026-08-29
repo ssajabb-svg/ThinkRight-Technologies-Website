@@ -1,0 +1,3 @@
+VERSION 8
+Homepage product selector moved to the top.
+Each selected product now uses the original side-by-side hero layout: product message on the left, animated demo on the right.

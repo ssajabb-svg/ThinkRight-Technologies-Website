@@ -1,0 +1,6 @@
+
+VERSION 9
+- Product tabs made smaller.
+- Tabs and hero moved upward.
+- Hero copy compacted slightly.
+- Animated product stage moved upward and resized so more of the full animation is visible immediately when the homepage opens.
