@@ -1,0 +1,37 @@
+ThinkRight Technologies website v11 — Updated Invoice Professional showcase
+
+Prepared from your uploaded FINAL v10 website and Invoice Professional 1.12.20 screenshots.
+
+WHAT CHANGED
+- Current screenshots replace the older invoice screenshots on the homepage and product page.
+- Updated animated slideshow with matching feature captions.
+- Pause/play and enlarge controls so visitors can read each screenshot.
+- Screenshot gallery covering AI, receipts, invoicing, quotes, customers, Excel import and user roles.
+- Sign-in screen and current version label.
+- Description of estimate electronic approval and multiline scope descriptions.
+- Omitted settings, named customer/quote/invoice lists, financial dashboard,
+  expense transactions and reports containing your real account figures.
+- Business identity/email visible in the selected screenshots is retained.
+- The other product pages and app links remain in place.
+
+INSTALL
+1. Download and extract the ZIP.
+2. Open the folder inside it.
+3. Upload its contents to the existing thinkrightinc.com website GitHub repository.
+   Files must be in the same locations as the current index.html, styles.css,
+   script.js and assets/ folder, without an extra version folder above them.
+4. Commit changes and allow your existing deployment process to complete.
+5. Refresh the homepage, choose Invoice Professional and open its product page.
+   Check Pause slideshow, Enlarge screenshot, gallery previews and Open App.
+
+This ZIP is a website source update. It has not been deployed to thinkrightinc.com.
+It does not modify the invoice application or its database.
+The Azan Clock integration still needs the current v1.7.3 clock source/audio.
+The contact page still contains its existing placeholders and its form still
+needs an email delivery service. This update does not activate contact delivery.
+
+CHECKS
+All eight pages passed local link/image and duplicate-ID checks.
+JavaScript syntax checked. Browser checks passed for the homepage product
+tab, screenshot enlargement, gallery preview, close and slideshow pause.
+No mobile device test or live-domain deployment was performed.

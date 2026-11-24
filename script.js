@@ -45,15 +45,7 @@ if(form)form.addEventListener('submit',e=>{e.preventDefault();document.getElemen
 // Invoice Professional animated showcase — same visual behavior as AIMS
 const invoiceSlides=[...document.querySelectorAll('.invoice-slide')];
 const invoiceTitle=document.getElementById('invoiceSlideTitle');
-const invoiceCards=[
-  {title:'Business Dashboard',one:['📊','Business Overview','Live Dashboard','Revenue, cash, expenses and status'],two:['💵','Cash Visibility','Revenue + Net Cash','See business performance quickly'],three:['☁️','Cloud Platform','Work Anywhere','Secure browser-based access']},
-  {title:'ThinkRight AI Assistant',one:['✨','Natural Language','Describe the Job','AI prepares a structured draft'],two:['🧠','ThinkRight AI','Human in Control','Review before save or send'],three:['⚡','Faster Workflow','Less Typing','Turn job details into a draft']},
-  {title:'AI Receipt Intelligence',one:['📷','Receipt Capture','Camera or Upload','JPG, PNG and PDF supported'],two:['🤖','AI Document Reading','Extract Details','Reduce repetitive data entry'],three:['✅','Review First','You Approve','Nothing is recorded blindly']},
-  {title:'Professional Invoicing',one:['🧾','Invoice Workflow','Fast Creation','Customer, labour, material or job'],two:['🔢','Smart Numbering','Automatic','Separate numbering by company'],three:['📧','Customer Delivery','Email Ready','Professional business documents']},
-  {title:'Quotes to Invoices',one:['📝','Create Quotes','Professional Estimates','Prepare work before invoicing'],two:['✅','Approval Workflow','Quote to Invoice','Move accepted work forward'],three:['🔁','Reuse Data','No Re-entry','Keep the workflow connected']},
-  {title:'Business Reporting',one:['📊','Business Reports','Sales + Expenses','Understand what is happening'],two:['📄','Professional Output','PDF + Print','Share management-ready reports'],three:['📈','Excel Export','Analyze Further','Keep your data portable']},
-  {title:'Smart Excel Import',one:['📥','Existing Records','Import History','Bring invoice data into ThinkRight'],two:['🧩','Smart Mapping','Recognize Columns','Match common invoice headings'],three:['✅','Safe Review','Preview First','Verify before final import']}
-];
+const invoiceCards=[{"title": "Invoice Professional Overview", "one": ["🧾", "One Workspace", "Invoice Professional", "Invoicing, payments, quotes and expenses"], "two": ["✨", "Practical AI", "Review First", "You approve drafts before saving"], "three": ["☁️", "Browser Access", "Work Anywhere", "Open your company workspace online"]}, {"title": "ThinkRight AI Assistant", "one": ["✨", "Natural Language", "Describe the Job", "AI prepares a structured draft"], "two": ["🧠", "Human Review", "You Stay in Control", "Review before anything is saved"], "three": ["⚡", "Less Re-entry", "Create a Draft", "Start from the work you completed"]}, {"title": "AI Receipt Scanning", "one": ["📷", "Expense Capture", "Scan or Upload", "Camera, JPG, PNG and PDF"], "two": ["🧾", "Document Reading", "Review the Details", "Check the extracted expense fields"], "three": ["➕", "Manual Entry", "No Receipt Required", "Enter an expense yourself"]}, {"title": "Create an Invoice", "one": ["🧾", "Clear Documents", "Itemized Work", "Labour, materials or fixed-price jobs"], "two": ["📅", "Billing Details", "Dates & Terms", "Customer, invoice date and due date"], "three": ["📧", "Business Email", "Send to Customers", "Use your connected company mailbox"]}, {"title": "Create an Estimate", "one": ["📝", "Scope of Work", "Readable Bullets", "Keep each work item on its own line"], "two": ["✍️", "Customer Approval", "Electronic Signatures", "Email a private signing link"], "three": ["🔁", "Quote to Invoice", "Reuse the Details", "Convert accepted work without re-entry"]}, {"title": "Customer Management", "one": ["👥", "Billing Contacts", "Keep Details Together", "Company, contact name and address"], "two": ["📧", "Email Recipients", "Primary + Secondary", "Keep billing contacts ready"], "three": ["🧾", "Connected Records", "Quotes & Invoices", "Select saved customers in your work"]}, {"title": "Smart Excel Import", "one": ["📥", "Existing Records", "Import from Excel", "Bring your invoice history with you"], "two": ["🧩", "Guided Mapping", "Analyze & Review", "Recognize common invoice headings"], "three": ["✅", "Duplicate Handling", "Review Before Import", "Skip or replace duplicate invoice numbers"]}, {"title": "Company Users & Roles", "one": ["👥", "Team Access", "Add Company Users", "Keep your team in one workspace"], "two": ["🔐", "Account Roles", "Assign a Role", "Set the role for each company user"], "three": ["🏢", "Company Separation", "Separate Workspaces", "Keep each company’s records together"]}];
 function setInvoiceCard(n,data){
   const icon=document.getElementById('invoiceCard'+n+'Icon'),label=document.getElementById('invoiceCard'+n+'Label'),value=document.getElementById('invoiceCard'+n+'Value'),detail=document.getElementById('invoiceCard'+n+'Detail'),box=document.getElementById('invoiceCard'+n);
   if(!icon)return;
@@ -61,19 +53,29 @@ function setInvoiceCard(n,data){
   setTimeout(()=>{icon.textContent=data[0];label.textContent=data[1];value.textContent=data[2];detail.textContent=data[3];if(box)box.classList.remove('changing')},180);
 }
 if(invoiceSlides.length){
-  let invoiceIndex=0;
-  // Give the two strongest AI demonstrations more time on screen.
-  const invoiceDurations=[4800,7000,7000,4800,4800,5200,5200];
+  let invoiceIndex=0, paused=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const pauseButton=document.querySelector('[data-invoice-pause]');
+  const openButton=document.querySelector('[data-invoice-open]');
+  const syncPause=()=>{if(pauseButton){pauseButton.textContent=paused?'Play slideshow':'Pause slideshow';pauseButton.setAttribute('aria-pressed',String(paused))}};
+  if(pauseButton)pauseButton.addEventListener('click',()=>{paused=!paused;syncPause()});
+  syncPause();
   const advanceInvoiceShowcase=()=>{
-    invoiceSlides[invoiceIndex].classList.remove('active');
-    invoiceIndex=(invoiceIndex+1)%invoiceSlides.length;
-    invoiceSlides[invoiceIndex].classList.add('active');
-    const info=invoiceCards[invoiceIndex];
-    if(invoiceTitle)invoiceTitle.textContent=info.title;
-    setInvoiceCard(1,info.one);setInvoiceCard(2,info.two);setInvoiceCard(3,info.three);
-    window.setTimeout(advanceInvoiceShowcase,invoiceDurations[invoiceIndex]||5000);
+    if(!paused && !document.hidden){
+      invoiceSlides[invoiceIndex].classList.remove('active');
+      invoiceIndex=(invoiceIndex+1)%invoiceSlides.length;
+      invoiceSlides[invoiceIndex].classList.add('active');
+      const info=invoiceCards[invoiceIndex];
+      if(invoiceTitle)invoiceTitle.textContent=info.title;
+      setInvoiceCard(1,info.one);setInvoiceCard(2,info.two);setInvoiceCard(3,info.three);
+    }
+    window.setTimeout(advanceInvoiceShowcase,6500);
   };
-  window.setTimeout(advanceInvoiceShowcase,invoiceDurations[0]);
+  window.setTimeout(advanceInvoiceShowcase,6500);
+  if(openButton)openButton.addEventListener('click',()=>{
+    paused=true;syncPause();
+    const image=invoiceSlides[invoiceIndex].querySelector('img');
+    openInvoiceImage(image.getAttribute('src'),image.alt);
+  });
 }
 
 // Homepage unified product tabs
@@ -84,3 +86,19 @@ productTabs.forEach(tab=>tab.addEventListener('click',()=>{
   productTabs.forEach(t=>t.classList.toggle('active',t===tab));
   productPanels.forEach(panel=>panel.classList.toggle('active',panel.dataset.panel===name));
 }));
+
+// Readable full-size previews of the actual product screenshots.
+function openInvoiceImage(src,caption){
+  let dialog=document.getElementById('invoiceImageDialog');
+  if(!dialog){
+    dialog=document.createElement('dialog');dialog.id='invoiceImageDialog';dialog.className='invoice-image-dialog';
+    dialog.setAttribute('aria-labelledby','invoiceImageCaption');
+    dialog.innerHTML='<div class="invoice-dialog-bar"><p id="invoiceImageCaption"></p><button type="button" class="preview-control">Close preview</button></div><img alt="">';
+    document.body.appendChild(dialog);
+    dialog.querySelector('button').addEventListener('click',()=>dialog.close());
+    dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()});
+  }
+  dialog.querySelector('img').src=src;dialog.querySelector('img').alt=caption;
+  dialog.querySelector('p').textContent=caption;dialog.showModal();
+}
+document.querySelectorAll('[data-invoice-image]').forEach(button=>button.addEventListener('click',()=>openInvoiceImage(button.dataset.invoiceImage,button.dataset.caption)));
