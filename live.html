@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>ThinkRight Azan Clock — Live</title>
+<style>
+  html,body{margin:0;height:100%;background:#000;overflow:hidden}
+  #p,#p iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  #msg{position:absolute;inset:0;display:none;place-items:center;padding:20px;text-align:center;
+       color:#f4d58a;font:600 1.1rem -apple-system,Segoe UI,Roboto,sans-serif}
+</style>
+</head>
+<body>
+<div id="p"></div>
+<div id="msg"></div>
+<script>
+// ThinkRight Shia Azan Clock — live video helper page.
+// The clock shows this page inside its live window. Because this page has a real web address,
+// YouTube agrees to play the live broadcast here on every device, including iPhone and iPad.
+// Use: live.html?ch=<YouTube channel id>  or  live.html?v=<YouTube video id>
+(function(){
+  var q=new URLSearchParams(location.search);
+  var ch=(q.get('ch')||'').match(/^UC[0-9A-Za-z_-]{22}$/)?q.get('ch'):'';
+  var v=(q.get('v')||'').match(/^[0-9A-Za-z_-]{11}$/)?q.get('v'):'';
+  function tell(type,data){try{parent.postMessage({thinkrightLive:type,data:data},'*');}catch(e){}}
+  function say(t){var m=document.getElementById('msg');m.textContent=t;m.style.display='grid';}
+  if(!ch&&!v){say('No live broadcast was chosen.');tell('error','no-source');return;}
+  var s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';
+  s.onerror=function(){say('Could not reach YouTube. Check the internet.');tell('error','no-api');};
+  document.head.appendChild(s);
+  window.onYouTubeIframeAPIReady=function(){
+    var vars={autoplay:1,mute:1,playsinline:1,rel:0,modestbranding:1,controls:0,origin:location.origin};
+    if(ch)vars.channel=ch;
+    new YT.Player('p',{width:'100%',height:'100%',videoId:ch?'live_stream':v,playerVars:vars,events:{
+      onReady:function(e){try{e.target.mute();e.target.playVideo();}catch(x){}tell('ready');},
+      onStateChange:function(e){if(e.data===1)tell('playing');},
+      onError:function(e){tell('error',e.data);}
+    }});
+  };
+})();
+</script>
+</body>
+</html>
