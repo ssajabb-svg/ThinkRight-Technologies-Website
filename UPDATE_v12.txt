@@ -1,0 +1,13 @@
+ThinkRight Technologies website v12 — adds the free Shia Azan Clock page
+
+WHAT CHANGED
+- New page: azan-clock.html (Shia Azan Clock 1.9.6), using the site's header and footer.
+- New page: azan-clock-privacy.html (privacy policy, needed by Google Play and Apple).
+- New file: live.html (live view from the holy shrines; must stay at thinkrightinc.com/live.html).
+- New folder: images/azan-clock/ (screenshots for the Azan Clock page).
+- "Azan Clock" added to the menu on every page, and to the footer under Products.
+- Nothing else changed.
+
+INSTALL
+Upload everything in this folder to the thinkrightinc.com GitHub repository (same place as
+index.html), commit, and let Railway deploy. Then open thinkrightinc.com/azan-clock.html.
