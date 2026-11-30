@@ -531,3 +531,8 @@ body:has(.page-hero .eyebrow:first-child) .page-hero{
 .invoice-image-dialog::backdrop{background:#071a31d9}.invoice-dialog-bar{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:12px}.invoice-dialog-bar p{font-size:16px;line-height:1.4;margin:0}.invoice-image-dialog>img{display:block;width:100%;height:auto;max-height:calc(90dvh - 80px);object-fit:contain}
 @media(max-width:650px){.invoice-gallery{grid-template-columns:1fr}.invoice-preview-controls{width:100%;justify-content:center;bottom:-16px}.preview-control{font-size:14px;padding:9px 10px}.invoice-dialog-bar{align-items:flex-start}.invoice-dialog-bar p{font-size:14px}.invoice-image-dialog{padding:10px}.invoice-gallery-card span{padding:14px 16px}}
 @media(prefers-reduced-motion:reduce){.invoice-live-showcase .float-card,.invoice-live-showcase .ring,.invoice-screen-frame{animation:none!important}.invoice-slide,.invoice-gallery-card{transition:none!important}}
+
+/* Home: four product cards in a neat 2 x 2 grid; Azan Clock tab picture */
+.product-links.four{grid-template-columns:repeat(2,1fr)}
+@media(max-width:650px){.product-links.four{grid-template-columns:1fr}}
+.az-home-slides{background:#0b1a14}.az-home-slides .slide img{object-fit:contain;background:#0b1a14}
