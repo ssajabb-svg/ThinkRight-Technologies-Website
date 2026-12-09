@@ -673,6 +673,3 @@ body:has(.page-hero .eyebrow:first-child) .page-hero{
 @media(max-width:1000px){.rd-hero-grid,.rd-layout,.rd-collab{grid-template-columns:1fr}.rd-steps,.rd-principles{grid-template-columns:1fr 1fr}.rd-grid{grid-template-columns:1fr}.rd-side{position:static}}
 @media(max-width:650px){.rd-hero{padding:96px 0 46px}.rd-lead{font-size:16px}.rd-strip-grid{grid-template-columns:1fr 1fr}.rd-strip-grid div:nth-child(2){border-right:0}.rd-steps,.rd-principles,.rd-two,.rd-related{grid-template-columns:1fr}.rd-section{padding:56px 0}.rd-collab{padding:24px}.rd-block h2{font-size:26px}}
 @media(prefers-reduced-motion:reduce){.rd-card{transition:none}}
-
-/* V19 research simplification */
-.rd-hero-fig{background:#081c35;border:1px solid #315c83}.rd-hero-fig figcaption{color:#c9d9ec}.rd-hero-fig img{aspect-ratio:16/10;object-fit:cover}.rd-card-body{gap:8px}.rd-figure{max-width:850px}.rd-figure img{max-height:440px;object-fit:contain}.rd-card .rd-more{margin-top:10px}
