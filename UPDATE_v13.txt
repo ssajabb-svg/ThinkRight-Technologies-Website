@@ -1,0 +1,1 @@
+V13: Added research.html, eight original conceptual SVG illustrations, shared navigation/footer links and homepage research introduction. Existing Azan Clock and app files retained. No clinical validation claims.
