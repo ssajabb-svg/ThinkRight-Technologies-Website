@@ -561,3 +561,6 @@ body:has(.page-hero .eyebrow:first-child) .page-hero{
 @keyframes r16float{50%{transform:translateY(-6px)}}
 @media(max-width:850px){.r16-layout{grid-template-columns:1fr;gap:20px}.r16-side{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.r16-side .r14-label{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){.r16-stage span{animation:none}}
+
+/* V17 simplified research */
+.r16 .r14-hero{background-image:radial-gradient(ellipse at 80% 20%,#124e91,#071426 75%);}.r16 .r16-stage img{object-fit:contain;max-height:460px;background:#081c3c}.r16 .r14-grid .r14-copy{padding:18px}.r16 .r14-hero:after{animation:r17grid 14s linear infinite}@keyframes r17grid{to{background-position:44px 44px}}@media(prefers-reduced-motion:reduce){.r16 .r14-hero:after{animation:none}}
