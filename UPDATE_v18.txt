@@ -1,0 +1,17 @@
+ThinkRight Website V18 — Research & Development pages redesigned
+=================================================================
+Changed:  research.html, research-1.html ... research-8.html, styles.css (new block at the end)
+Added:    assets/research/v18/  (hero.svg + figure-1.svg ... figure-8.svg)
+Other pages: unchanged.
+
+- New professional medical-research look: dark hero, light content area, clear sections.
+- Eight new, distinct scientific figures (one per research area) in a clean journal style,
+  replacing the repeated AI-style images (two pairs were identical before).
+- Overview page: research process (4 steps), research areas with figures, principles,
+  collaboration section.
+- Each research area page: focus, figure with caption, research questions, approach,
+  potential applications, related areas, previous / next area.
+- Honest wording kept: all figures are labelled as schematic; research is exploratory;
+  medical concepts are not approved medical devices.
+- Old images in assets/research/ (v14-*.webp, research-*.svg) are no longer used by these
+  pages and can be deleted later.
