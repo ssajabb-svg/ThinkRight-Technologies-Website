@@ -1,0 +1,1 @@
+V15: Eight dedicated research pages; existing V14 files retained. Existing AI imagery reused across research galleries. No live deployment.
