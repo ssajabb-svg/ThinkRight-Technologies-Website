@@ -587,9 +587,14 @@ body:has(.page-hero .eyebrow:first-child) .page-hero{
 .rd-hero-area{padding:110px 0 54px}
 .rd-back{display:inline-block;color:#9fe6f5;font-weight:700;text-decoration:none;margin-bottom:18px;font-size:14px}
 .rd-back:hover{text-decoration:underline}
-.rd-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.rd-meta span{font-size:13px;padding:6px 12px;border-radius:30px;border:1px solid rgba(111,224,214,.45);color:#d8f6f2}
-.rd-meta .rd-stage{background:#0f8b8d;border-color:#0f8b8d;color:#fff;font-weight:700}
+.rd-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:22px;font-size:14px;color:#c9d9ec;cursor:default}
+.rd-meta span{position:relative;padding-left:14px}
+.rd-meta span:before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:50%;background:#5fd3f3}
+.rd-meta .rd-stage{padding-left:0;color:#fff;font-weight:700;margin-right:6px}
+.rd-meta .rd-stage:before{display:none}
+.rd-meta .rd-stage b{color:#6fe0d6;font-weight:700}
+.rd-meta .rd-topics{padding-left:0;color:#8fa6c2;text-transform:uppercase;letter-spacing:.12em;font-size:11px;font-weight:700}
+.rd-meta .rd-topics:before{display:none}
 .rd-strip{background:#fff;border-bottom:1px solid #e1e8f2}
 .rd-strip-grid{display:grid;grid-template-columns:repeat(4,1fr)}
 .rd-strip-grid div{padding:22px 10px;text-align:center;border-right:1px solid #e6edf5}
@@ -668,3 +673,6 @@ body:has(.page-hero .eyebrow:first-child) .page-hero{
 @media(max-width:1000px){.rd-hero-grid,.rd-layout,.rd-collab{grid-template-columns:1fr}.rd-steps,.rd-principles{grid-template-columns:1fr 1fr}.rd-grid{grid-template-columns:1fr}.rd-side{position:static}}
 @media(max-width:650px){.rd-hero{padding:96px 0 46px}.rd-lead{font-size:16px}.rd-strip-grid{grid-template-columns:1fr 1fr}.rd-strip-grid div:nth-child(2){border-right:0}.rd-steps,.rd-principles,.rd-two,.rd-related{grid-template-columns:1fr}.rd-section{padding:56px 0}.rd-collab{padding:24px}.rd-block h2{font-size:26px}}
 @media(prefers-reduced-motion:reduce){.rd-card{transition:none}}
+
+/* V19 research simplification */
+.rd-hero-fig{background:#081c35;border:1px solid #315c83}.rd-hero-fig figcaption{color:#c9d9ec}.rd-hero-fig img{aspect-ratio:16/10;object-fit:cover}.rd-card-body{gap:8px}.rd-figure{max-width:850px}.rd-figure img{max-height:440px;object-fit:contain}.rd-card .rd-more{margin-top:10px}

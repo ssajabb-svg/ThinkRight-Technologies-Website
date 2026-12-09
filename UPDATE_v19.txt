@@ -1,0 +1,1 @@
+V19: unique homepage hero, text-only portfolio links, one distinct image per research detail page, concise descriptions, no related image repeats, clarified research status. Other pages unchanged.
