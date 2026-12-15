@@ -39,7 +39,7 @@ const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isInte
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 const year=document.getElementById('year');if(year)year.textContent=new Date().getFullYear();
 const form=document.getElementById('demoForm');
-if(form)form.addEventListener('submit',e=>{e.preventDefault();document.getElementById('formNote').textContent='Thank you. This form will be connected to your professional email after the domain is finalized.';e.target.reset();});
+if(form&&!form.getAttribute('action'))form.addEventListener('submit',e=>{e.preventDefault();document.getElementById('formNote').textContent='Thank you. This form will be connected to your professional email after the domain is finalized.';e.target.reset();});
 
 
 // Invoice Professional animated showcase — same visual behavior as AIMS

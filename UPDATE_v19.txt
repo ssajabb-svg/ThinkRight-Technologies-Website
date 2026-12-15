@@ -9,4 +9,8 @@ Replaced:
 KEEP (do not delete):
   live.html - the Azan Clock app still uses thinkrightinc.com/live.html for the live video.
   images/azan-clock/ - harmless; can be deleted after the app moves to thinkrightazan.com.
+Contact form (contact.html) now really sends: messages go to info@thinkrightinc.com
+  through FormSubmit. New page thanks.html is shown after sending. script.js updated
+  so the form is no longer blocked. FIRST TIME: send a test, then click "Activate Form"
+  in the email FormSubmit sends to info@thinkrightinc.com.
 Other pages: unchanged.
