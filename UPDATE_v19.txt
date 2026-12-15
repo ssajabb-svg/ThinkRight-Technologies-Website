@@ -1,1 +1,12 @@
-V19: unique homepage hero, text-only portfolio links, one distinct image per research detail page, concise descriptions, no related image repeats, clarified research status. Other pages unchanged.
+ThinkRight Website V19 - Shia Azan Clock moved to its own website (thinkrightazan.com)
+=====================================================================================
+Changed (Azan Clock links removed from menu and footer):
+  index.html (also removed the Azan Clock tab and product card on the home page),
+  about.html, aims-inventory.html, builder-studio.html, contact.html, industries.html,
+  invoice-professional.html, solutions.html, research.html, research-1 ... research-8.html
+Replaced:
+  azan-clock.html, azan-clock-privacy.html  -> now send visitors to thinkrightazan.com
+KEEP (do not delete):
+  live.html - the Azan Clock app still uses thinkrightinc.com/live.html for the live video.
+  images/azan-clock/ - harmless; can be deleted after the app moves to thinkrightazan.com.
+Other pages: unchanged.
