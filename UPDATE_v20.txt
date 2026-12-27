@@ -1,0 +1,16 @@
+ThinkRight Website V20 - AI Virtual Assistant added
+===================================================
+New:
+  ai-virtual-assistant.html           the new product page
+  assets/ai-virtual-assistant.webp    its picture
+Changed:
+  index.html      new product box "ThinkRight AI Virtual Assistant" (four boxes, two by two)
+  contact.html    new "Interested in" list; more industries (Clinic, Real Estate, Restaurant, Auto Service)
+  Menu and footer link: about, aims-inventory, builder-studio, industries, invoice-professional, solutions, thanks
+  Footer link only: research.html, research-1 ... research-8.html
+Not changed (keep them on GitHub, do not delete): styles.css, script.js, live.html, assets, all other files.
+Made from V19 (December 14). Do not use the V17/V18 folders in Downloads, they are older.
+
+UPLOAD: open this folder, press Ctrl+A to select everything, and drag it into
+GitHub > website repository > Add file > Upload files > Commit changes. Railway updates the site by itself.
+CHECK: thinkrightinc.com/ai-virtual-assistant.html, then send one test message from the Contact page.
